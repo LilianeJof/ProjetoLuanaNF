@@ -1,0 +1,105 @@
+/* Estilos Gerais e Fundo */
+@page {
+    size: A4;
+    margin: 20mm;
+    background-color: #f0f9ff;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0f2fe 0%, #fef3c7 100%);
+    color: #1e293b; 
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container Principal */
+.container {
+    background-color: #ffffff;
+    max-width: 800px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 4px solid #bae6fd;
+    margin: 0 auto;
+}
+
+/* Título Principal (h1) */
+h1 {
+    color: #0369a1; 
+    text-align: center;
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Bloco de Destaque (section dos conceitos) */
+.conceitos-bloco {
+    background: #fff7ed;
+    border: 2px dashed #d97706;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.conceitos-bloco h2 {
+    color: #c2410c; 
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+/* Parágrafos (p) */
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* Section dos Valores/Lista */
+.valores-bloco {
+    text-align: center;
+}
+
+.valores-bloco h2 {
+    color: #0d9488;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+/* Lista (ul e li) */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: table;
+    width: 100%;
+}
+
+li {
+    background-color: #f8fafc;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    border-left: 5px solid #0d9488;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+/* Esconde os emojis dos leitores de tela */
+[aria-hidden="true"] {
+    display: inline-block;
+    margin: 0 5px;
+}
